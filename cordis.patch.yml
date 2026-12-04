@@ -10,5 +10,9 @@
       name: dsh-think-chinese
       config:
         enabled: true
-        # 系统提示里的插入位置：persona(0) 之后、工具说明(500) 之前
-        order: 100
+        # 系统提示里的位置：紧跟 harness identity(-1000)，早于 persona(0) 和工具说明(500)
+        order: -900
+        # 每轮运行时上下文里的位置：内置 SANDBOX_POLICY 是 110，这里排最前
+        contextOrder: 1
+        # 关掉「每轮硬要求」就设 false，只保留系统提示规则
+        reminder: true
