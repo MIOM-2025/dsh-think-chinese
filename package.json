@@ -1,0 +1,43 @@
+{
+  "name": "dsh-think-chinese",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "让 DSH 的思考过程一律用中文；回答语言跟随用户提问的语言。",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "reasoning",
+    "chinese",
+    "thinking"
+  ],
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MIOM-2025/dsh-think-chinese.git"
+  },
+  "homepage": "https://github.com/MIOM-2025/dsh-think-chinese",
+  "bugs": {
+    "url": "https://github.com/MIOM-2025/dsh-think-chinese/issues"
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  }
+}

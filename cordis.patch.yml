@@ -1,0 +1,14 @@
+# ============================================================================
+# dsh-think-chinese —— bundle patch
+# ============================================================================
+# 把这个插件插进 profile 的配置树。
+# 装法：dsh plugin --profile web add link:~/dsh-think-chinese
+# 并把它加进 profile package.json 的 dsh.profile.bundles 列表。
+# ============================================================================
+- insert:
+    - id: think-chinese
+      name: dsh-think-chinese
+      config:
+        enabled: true
+        # 系统提示里的插入位置：persona(0) 之后、工具说明(500) 之前
+        order: 100
